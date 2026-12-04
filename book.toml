@@ -1,0 +1,5 @@
+[book]
+authors = ["github.com/jerryshell", "github.com/zcyc"]
+language = "zh"
+src = "src"
+title = "Bitidea 开发手册 Linux 篇"
